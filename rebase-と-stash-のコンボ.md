@@ -1,12 +1,12 @@
 - 1. ブランチを切って作業する
-  - git switch -c feature/fix*todo*#6
-- 2. 開発中に、変更を一時的に stash してブランチを移動する
+  - git switch -c feature/fix_todo_#6
+- 2. 開発中に、変更を一時的に stash
   - git stash もしくは git stash save "スタッシュ名"
   - git switch main
-- 3. main ブランチの変更を取り込む
+- 3. main ブランチに移動し、main ブランチを最新の状態にする
   - git pull origin HEAD
 - 4. 作業ブランチに戻る
-  - git switch feature/fix*todo*#6
+  - git switch feature/fix_todo_#6
 - 5. main ブランチの変更を rebase する
   - git rebase main
 - 6. コミットする（rebase 後は強制プッシュが必要）
