@@ -18,3 +18,5 @@ push済みのコミットを、変更前の内容で新しいコミットとし�
   - git revert --continue
   - コミット編集画面が開くので編集
   - git push
+- revertを中止したい：
+  - git revert --abort
